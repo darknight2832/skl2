@@ -1,0 +1,241 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;700;800&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+--ink:#1a1a1a;--ink2:#444;--ink3:#888;
+--line:rgba(0,0,0,0.10);
+--card:#fff;--page:#f5f3ef;
+--blue:#185FA5;--blue-bg:#E6F1FB;
+--teal:#0F6E56;--teal-bg:#E1F5EE;
+--amber:#854F0B;--amber-bg:#FAEEDA;
+--tag-r:6px;
+}
+@media(prefers-color-scheme:dark){
+:root{--ink:#f0ede6;--ink2:#b8b4ac;--ink3:#6b6860;--line:rgba(255,255,255,0.09);--card:#1e1d1b;--page:#141311;--blue:#85B7EB;--blue-bg:#042C53;--teal:#5DCAA5;--teal-bg:#04342C;--amber:#EF9F27;--amber-bg:#412402;}
+}
+body{font-family:'Syne',sans-serif;background:var(--page);color:var(--ink);padding:0 0 40px;}
+
+.hero{padding:40px 32px 28px;border-bottom:0.5px solid var(--line);}
+.hero-label{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.12em;color:var(--ink3);text-transform:uppercase;margin-bottom:10px;}
+.hero-title{font-size:28px;font-weight:800;line-height:1.2;margin-bottom:10px;}
+.hero-sub{font-size:14px;color:var(--ink2);line-height:1.6;max-width:560px;}
+
+.product{border-bottom:0.5px solid var(--line);padding:28px 32px;}
+.p-header{display:flex;align-items:flex-start;gap:16px;margin-bottom:20px;}
+.p-index{font-family:'DM Mono',monospace;font-size:11px;color:var(--ink3);padding-top:3px;min-width:24px;}
+.p-meta{flex:1;}
+.p-name{font-size:20px;font-weight:700;line-height:1.2;margin-bottom:6px;}
+.p-tagline{font-size:13px;color:var(--ink2);}
+
+.tag{display:inline-block;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:var(--tag-r);margin:0 4px 4px 0;}
+.tag-blue{background:var(--blue-bg);color:var(--blue);}
+.tag-teal{background:var(--teal-bg);color:var(--teal);}
+.tag-amber{background:var(--amber-bg);color:var(--amber);}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;}
+@media(max-width:560px){.grid-2{grid-template-columns:1fr;}}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:16px;}
+@media(max-width:600px){.grid-3{grid-template-columns:1fr;}}
+
+.block{background:var(--card);border:0.5px solid var(--line);border-radius:10px;padding:16px;}
+.block-label{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin-bottom:8px;}
+.block-text{font-size:13px;color:var(--ink2);line-height:1.6;}
+.block-title{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:6px;}
+
+.problem-strip{background:var(--amber-bg);border:0.5px solid var(--amber);border-radius:10px;padding:16px;margin-bottom:12px;}
+.problem-strip .block-label{color:var(--amber);}
+.problem-strip .block-text{color:var(--ink);}
+
+.solution-strip{background:var(--teal-bg);border:0.5px solid var(--teal);border-radius:10px;padding:16px;margin-bottom:12px;}
+.solution-strip .block-label{color:var(--teal);}
+.solution-strip .block-text{color:var(--ink);}
+
+.vision-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+.vision-pill{background:var(--blue-bg);color:var(--blue);border-radius:20px;padding:5px 14px;font-size:12px;font-family:'DM Mono',monospace;}
+
+.divider{width:32px;height:2px;background:var(--ink3);border-radius:2px;margin:0 0 14px;}
+
+.stat-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+.stat{background:var(--card);border:0.5px solid var(--line);border-radius:8px;padding:10px 16px;min-width:110px;}
+.stat-num{font-size:22px;font-weight:800;line-height:1;}
+.stat-desc{font-size:11px;font-family:'DM Mono',monospace;color:var(--ink3);margin-top:3px;}
+
+.footer{padding:24px 32px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.footer-text{font-family:'DM Mono',monospace;font-size:11px;color:var(--ink3);}
+</style>
+
+<div class="hero">
+  <div class="hero-label">Industrial AI — Product Portfolio · 2025</div>
+  <div class="hero-title">Smart Factory Intelligence Suite</div>
+  <div class="hero-sub">Three AI-powered systems purpose-built to eliminate the silent losses inside modern manufacturing and industrial operations — where humans miss, machines forget, and paper trails lie.</div>
+</div>
+
+<!-- PRODUCT 1 -->
+<div class="product">
+  <div class="p-header">
+    <div class="p-index">01</div>
+    <div class="p-meta">
+      <div class="p-name">Inventory Management System</div>
+      <div class="p-tagline">Real-time stock intelligence with AI-driven forecasting &amp; anomaly detection</div>
+    </div>
+  </div>
+  <div>
+    <span class="tag tag-amber">Supply Chain</span>
+    <span class="tag tag-blue">AI Forecasting</span>
+    <span class="tag tag-teal">Real-Time Tracking</span>
+  </div>
+
+  <div class="problem-strip" style="margin-top:16px;">
+    <div class="block-label">The Problem</div>
+    <div class="block-text">Industries have long relied on manual stock counts, spreadsheets, and gut-feeling reordering. This creates ghost inventory — items that appear in logs but are physically missing or damaged — leading to production halts, over-purchasing, and massive storage costs. A single miscounted component can stop an entire assembly line for hours. Theft, spoilage, misplacement, and supplier delays compound silently until it's too late.</div>
+  </div>
+
+  <div class="solution-strip">
+    <div class="block-label">How We Solve It</div>
+    <div class="block-text">Our IMS uses IoT-connected barcode/RFID scanners, weight sensors, and AI models to track every item in real time from receiving dock to dispatch. The predictive engine learns consumption patterns, flags anomalies (sudden drops, unusual withdrawals), and auto-triggers purchase orders before stock runs critical. One unified dashboard replaces spreadsheets, WhatsApp messages, and clipboard rounds.</div>
+  </div>
+
+  <div class="grid-3">
+    <div class="block">
+      <div class="block-label">AI Prediction</div>
+      <div class="block-title">Demand forecasting</div>
+      <div class="block-text">ML models analyze 12+ months of usage patterns, seasonal shifts, and supplier lead times to predict stock needs 4–6 weeks ahead.</div>
+    </div>
+    <div class="block">
+      <div class="block-label">Image Recognition</div>
+      <div class="block-title">Visual stock audit</div>
+      <div class="block-text">Cameras scan shelf zones and compare against digital planograms. Misplaced, empty, or damaged stock is flagged without any human walkthrough.</div>
+    </div>
+    <div class="block">
+      <div class="block-label">Smart Alerts</div>
+      <div class="block-title">Anomaly detection</div>
+      <div class="block-text">Any unusual consumption spike, suspicious withdrawal, or discrepancy between physical and system counts triggers an immediate alert to managers.</div>
+    </div>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><div class="stat-num" style="color:var(--teal);">40%</div><div class="stat-desc">reduction in stockouts</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--teal);">60%</div><div class="stat-desc">less manual counting time</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--teal);">99.2%</div><div class="stat-desc">inventory accuracy</div></div>
+  </div>
+</div>
+
+<!-- PRODUCT 2 -->
+<div class="product">
+  <div class="p-header">
+    <div class="p-index">02</div>
+    <div class="p-meta">
+      <div class="p-name">Attendance Monitoring System</div>
+      <div class="p-tagline">Geofencing + camera vision — dual-layer workforce presence verification</div>
+    </div>
+  </div>
+  <div>
+    <span class="tag tag-amber">Workforce</span>
+    <span class="tag tag-blue">Geofencing</span>
+    <span class="tag tag-teal">Face Recognition</span>
+  </div>
+
+  <div class="problem-strip" style="margin-top:16px;">
+    <div class="block-label">The Problem</div>
+    <div class="block-text">Buddy punching — where one employee clocks in for a colleague — costs industries billions annually. Traditional punch cards, PINs, and even basic biometrics are easy to circumvent. Remote sites, large factory floors, and shift-based work makes it nearly impossible to verify whether the right person is at the right place at the right time. HR fraud, ghost employees, overtime manipulation, and safety non-compliance all stem from broken attendance infrastructure.</div>
+  </div>
+
+  <div class="solution-strip">
+    <div class="block-label">How We Solve It</div>
+    <div class="block-text">Our system uses a two-factor verification approach: geofencing confirms the employee's device (mobile/badge) is physically within the designated work zone, while computer vision cameras verify their face at entry points in real time. Both factors must align for a valid clock-in. This makes impersonation virtually impossible and provides a tamper-proof audit trail with timestamps, photos, and GPS coordinates for every attendance record.</div>
+  </div>
+
+  <div class="grid-2">
+    <div class="block">
+      <div class="block-label">Layer 1 — Geofencing</div>
+      <div class="block-title">GPS boundary enforcement</div>
+      <div class="block-text">Virtual perimeters are drawn around the facility, zones, or machines. The employee's mobile app or smart badge must be detected inside that boundary. Radius can be set to within 10 meters for precision. Auto clock-out triggers if they leave the zone during a shift.</div>
+    </div>
+    <div class="block">
+      <div class="block-label">Layer 2 — Camera Vision</div>
+      <div class="block-title">Face recognition at entry</div>
+      <div class="block-text">IP cameras at entry gates run real-time facial recognition against the registered employee database. Liveness detection prevents photo spoofing. Recognizes face even with masks, helmets, or safety glasses using facial geometry landmarks.</div>
+    </div>
+  </div>
+
+  <div class="block" style="margin-bottom:12px;">
+    <div class="block-label">AI Image Recognition &amp; Predictions</div>
+    <div class="block-text" style="margin-bottom:8px;">The vision system does more than identity check. It recognizes PPE compliance (helmet, vest, gloves present or absent), detects unauthorized persons in restricted zones, monitors fatigue indicators (drooping eyes, slumped posture), and predicts absenteeism risk by correlating late arrivals, short shifts, and pattern changes over time.</div>
+    <div class="vision-row">
+      <span class="vision-pill">Face ID</span>
+      <span class="vision-pill">PPE detection</span>
+      <span class="vision-pill">Zone intrusion</span>
+      <span class="vision-pill">Fatigue analysis</span>
+      <span class="vision-pill">Absenteeism prediction</span>
+      <span class="vision-pill">Shift pattern learning</span>
+    </div>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><div class="stat-num" style="color:var(--blue);">0%</div><div class="stat-desc">buddy punching possible</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--blue);">97%</div><div class="stat-desc">recognition accuracy</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--blue);">&lt;1s</div><div class="stat-desc">clock-in time</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--blue);">24/7</div><div class="stat-desc">autonomous monitoring</div></div>
+  </div>
+</div>
+
+<!-- PRODUCT 3 -->
+<div class="product">
+  <div class="p-header">
+    <div class="p-index">03</div>
+    <div class="p-meta">
+      <div class="p-name">AI Vision Check — Screw &amp; Component Counter</div>
+      <div class="p-tagline">Automated visual inspection, counting &amp; defect prediction on the production line</div>
+    </div>
+  </div>
+  <div>
+    <span class="tag tag-amber">Quality Control</span>
+    <span class="tag tag-blue">Computer Vision</span>
+    <span class="tag tag-teal">Defect Prediction</span>
+  </div>
+
+  <div class="problem-strip" style="margin-top:16px;">
+    <div class="block-label">The Problem</div>
+    <div class="block-text">In precision manufacturing, a single missing screw, misaligned bolt, or defective component can cause catastrophic product failure — from a malfunctioning car engine to a collapsed medical device. Human inspectors working 8–12 hour shifts suffer from attention fatigue and typically catch only 80–85% of defects. Counting hundreds of tiny screws per unit, per minute, per hour is simply beyond reliable human capacity. Defects slip through, recalls happen, reputation collapses.</div>
+  </div>
+
+  <div class="solution-strip">
+    <div class="block-label">How We Solve It</div>
+    <div class="block-text">High-resolution industrial cameras mounted above conveyor belts or assembly stations capture images of each product unit in milliseconds. Our custom-trained vision AI performs object detection, counting, positional verification, and surface defect analysis simultaneously. Every screw is counted. Every bolt is checked for proper torque indicators. Every surface is scanned for cracks, scratches, or deformations — all without slowing the line.</div>
+  </div>
+
+  <div class="grid-3">
+    <div class="block">
+      <div class="block-label">Image Counting</div>
+      <div class="block-title">Precision object counting</div>
+      <div class="block-text">The model detects and counts individual screws, bolts, rivets, or components even when clustered tightly together. Trained on thousands of labeled images, it maintains accuracy under varying light, angle, and speed conditions on the line.</div>
+    </div>
+    <div class="block">
+      <div class="block-label">Recognition</div>
+      <div class="block-title">Component classification</div>
+      <div class="block-text">Each component is classified by type (M3, M4, hex, torx), orientation, and placement validity. Wrong screw in wrong hole is flagged instantly. Recognizes 200+ component variants with 99%+ classification accuracy.</div>
+    </div>
+    <div class="block">
+      <div class="block-label">Prediction</div>
+      <div class="block-title">Defect &amp; failure forecast</div>
+      <div class="block-text">AI learns patterns that precede failures — micro-scratches that worsen under load, corrosion early signs, dimensional drift. It predicts which units are likely to fail QA at end-of-line, enabling early rejection before resources are wasted.</div>
+    </div>
+  </div>
+
+  <div class="block" style="margin-bottom:12px;">
+    <div class="block-label">Full Vision Pipeline</div>
+    <div class="block-text">Camera captures frame → Pre-processing (noise reduction, contrast normalization) → Object detection model identifies all components → Counting &amp; position mapping → Classification of each item → Defect surface scan → Pass / Fail / Review decision → Data logged to QC dashboard → Predictive model updated with result feedback. Entire cycle runs in under 200 milliseconds per unit.</div>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><div class="stat-num" style="color:var(--amber);">99.6%</div><div class="stat-desc">counting accuracy</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--amber);">200ms</div><div class="stat-desc">per inspection cycle</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--amber);">3×</div><div class="stat-desc">faster than human QC</div></div>
+    <div class="stat"><div class="stat-num" style="color:var(--amber);">85%</div><div class="stat-desc">defect catch improvement</div></div>
+  </div>
+</div>
+
+<div class="footer">
+  <span class="footer-text">Smart Factory Intelligence Suite · Industrial AI Division · All systems edge-deployable</span>
+</div>
